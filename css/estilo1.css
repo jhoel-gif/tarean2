@@ -1,0 +1,27 @@
+*{
+    margin:5px;
+    padding: 3px;
+    border: 2px;
+}
+body{
+    background-color: rgb(169, 181, 181);
+}
+header{
+    background-color: aqua;
+    width: auto;
+    height: 50px;
+}
+nav{
+    background-color:blue;
+}
+section{
+    background-color: antiquewhite;
+    width: auto;
+    height: 100px;
+}
+aside{
+    background-color: aquamarine;
+}
+footer{
+    background-color: blanchedalmond;
+}
